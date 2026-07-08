@@ -1,49 +1,21 @@
-# AI-Tutor
-AI Tutor is an AI-powered learning assistant that helps students understand concepts, answer questions, solve coding problems, and receive personalized learning support through an interactive interface.
-
-## Description
-
-AI Tutor is an AI-powered learning assistant that helps students understand concepts, answer questions, solve coding problems, and receive personalized learning support through an interactive interface.
+# AI Tutor using Google Gemini
 
 ## Features
+- Interactive AI Tutor
+- Subject & difficulty selection
+- Practical examples
+- Quiz generation
+- Markdown lesson download
 
-* 🤖 AI-powered question answering
-* 📚 Personalized learning support
-* 💻 Coding assistance
-* 📝 Homework and assignment help
-* 🔍 Concept explanations
-* ⚡ Fast and interactive responses
+## Setup
 
-## Technologies Used
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
 
-* Python
-* Streamlit
-* OpenAI API / Gemini API
-* HTML
-* CSS
-* Git & GitHub
+Rename .env.example to .env
 
-## How It Works
+GOOGLE_API_KEY=YOUR_API_KEY
 
-1. Enter a question or topic.
-2. The AI processes the input.
-3. The tutor provides clear and accurate responses.
-4. Continue the conversation with follow-up questions.
-
-## Applications
-
-* Self-learning
-* Programming education
-* Exam preparation
-* Homework assistance
-
-## Future Enhancements
-
-* Voice support
-* PDF-based learning
-* Multi-language support
-* Progress tracking
-
-## Conclusion
-
-AI Tutor makes learning easier by providing instant, AI-powered assistance through a simple and user-friendly interface.
+Run:
+streamlit run app.py
